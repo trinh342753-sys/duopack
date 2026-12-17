@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DuoPack in 3D</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Spin it, open it, split it in two. DuoPack is a 35L travel backpack that becomes two bags.">
+<meta name="theme-color" content="#f6f6f4">
+<meta property="og:title" content="DuoPack in 3D">
+<meta property="og:description" content="Spin it, open it, split it in two.">
+<meta property="og:image" content="https://trinh342753-sys.github.io/duopack/poster.jpg">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="bag.bin" as="fetch" crossorigin>
+<link rel="preload" href="fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" tabindex="0" role="img" aria-label="3D DuoPack backpack. Drag or use the arrow keys to turn it. Press Enter to open it."></canvas>
+<div id="dots"></div>
+<p id="hint">Drag to spin. Tap to open.</p>
+<div id="dock">
+  <div id="colors" role="group" aria-label="Colour"></div>
+  <div id="acts" role="group" aria-label="Bag controls">
+    <button data-act="open">Open</button><button data-act="split">Split</button><button data-act="fold">Fold</button><button data-act="features">Features</button>
+  </div>
+</div>
+<section id="card" aria-label="Feature" inert>
+  <div aria-live="polite"><h2 id="ft"></h2><p id="fd"></p></div>
+  <nav>
+    <button id="prev" aria-label="Previous feature"><svg viewBox="0 0 24 24"><path d="M14.5 6l-6 6 6 6"/></svg></button>
+    <span id="fi"></span>
+    <button id="next" aria-label="Next feature"><svg viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6"/></svg></button>
+    <button id="close">Done</button>
+  </nav>
+</section>
+<div id="load"><span>DuoPack</span><i><b id="bar"></b></i></div>
+<div id="nogl"><img src="poster.jpg" alt="DuoPack backpack in orange and teal"><p>This browser can’t show the 3D bag. Try opening the link in Safari or Chrome.</p></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
