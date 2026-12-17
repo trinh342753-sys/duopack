@@ -11,31 +11,32 @@
 <meta property="og:image" content="https://trinh342753-sys.github.io/duopack/poster.jpg">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
-<link rel="preload" href="bag.bin" as="fetch" crossorigin>
+<link rel="preload" href="bag.bin?v=fe8d7960" as="fetch" crossorigin>
 <link rel="preload" href="fredoka.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=fe8d7960">
 </head>
 <body>
 <div id="view"><canvas id="c" tabindex="0" role="img" aria-label="3D DuoPack backpack. Drag or use the arrow keys to turn it. Press Enter to open it."></canvas></div>
 <div id="dots"></div>
-<p id="hint">Drag to spin. Tap to open.</p>
 <div id="dock">
+  <p id="hint">Drag to spin. Tap to open.</p>
+  <div id="pull"><input id="zip" type="range" min="0" max="100" step="any" value="0" aria-label="Zip that joins the two bags"><i class="shut"></i><span aria-hidden="true">Slide to unzip</span><i class="ajar"><i></i></i><span aria-hidden="true">Slide back to join</span><i class="tab"><b></b></i></div>
   <div id="colors" role="group" aria-label="Colour"></div>
   <div id="acts" role="group" aria-label="Bag controls">
     <button data-act="open">Open</button><button data-act="split">Split</button><button data-act="fold">Fold</button><button data-act="features">Features</button>
   </div>
 </div>
 <section id="card" aria-label="Feature" inert>
+  <button id="close" aria-label="Close features"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button>
   <div aria-live="polite"><h2 id="ft"></h2><p id="fd"></p></div>
   <nav>
     <button id="prev" aria-label="Previous feature"><svg viewBox="0 0 24 24"><path d="M14.5 6l-6 6 6 6"/></svg></button>
     <span id="fi"></span>
-    <button id="next" aria-label="Next feature"><svg viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6"/></svg></button>
-    <button id="close">Done</button>
+    <button id="next">Next</button>
   </nav>
 </section>
 <div id="load"><span>DuoPack</span><i><b id="bar"></b></i></div>
 <div id="nogl"><img src="poster.jpg" alt="DuoPack backpack in orange and teal"><p>This browser can’t show the 3D bag. Try opening the link in Safari or Chrome.</p></div>
-<script type="module" src="app.js"></script>
+<script type="module" src="app.js?v=fe8d7960"></script>
 </body>
 </html>
